@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AiT — Aspire Institute of Technology</title>
+<meta name="description" content="Pakistan's first internationally certified AI &amp; Tech skills institute. Learn from home, earn an international certificate, and become part of an AI-powered Pakistan. A project of Aspire Group Pakistan." />
+<meta name="theme-color" content="#0A1220" />
+<link rel="icon" href="assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ ICON SPRITE — monoline, 24px grid, 1.5 stroke ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <g id="i-base" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></g>
+</defs>
+<symbol id="ic-cert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5 7 22l5-2.6L17 22l-1.5-8.5"/><path d="m10 9 1.4 1.5L14.2 7.5"/>
+</symbol>
+<symbol id="ic-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m14.5 6.5 3-3a4 4 0 0 1-5 5l-7 7a2.1 2.1 0 1 0 3 3l7-7a4 4 0 0 0 5-5l-3 3-1.5-.5Z"/><path d="m6 6 3 3"/><path d="M4 4.5 6 3l2 3-1 2-3-2Z"/>
+</symbol>
+<symbol id="ic-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>
+</symbol>
+<symbol id="ic-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3.5 13.7 9l5.5 1.7-5.5 1.7L12 18l-1.7-5.6L4.8 10.7 10.3 9 12 3.5Z"/><path d="M18.5 16.5 19.2 19l2.3.8-2.3.8-.7 2.4"/>
+</symbol>
+<symbol id="ic-mentor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/><path d="M18.5 4.5h3v3"/>
+</symbol>
+<symbol id="ic-earn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 18.5 9 12l4 3.5 8-9"/><path d="M16.5 6.5H21v4.5"/>
+</symbol>
+<symbol id="ic-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 4.5h6a2.5 2.5 0 0 1 2.5 2.5v13a2 2 0 0 0-2-2H4Z"/><path d="M20 4.5h-6a2.5 2.5 0 0 0-2.5 2.5v13a2 2 0 0 1 2-2H20Z"/>
+</symbol>
+<symbol id="ic-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m8.5 8-4.5 4 4.5 4"/><path d="m15.5 8 4.5 4-4.5 4"/><path d="m13.5 5-3 14"/>
+</symbol>
+<symbol id="ic-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 7.5a2 2 0 0 1 2-2h3.8a2 2 0 0 1 1.6.8l1 1.4H19a2 2 0 0 1 2 2v8.8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+</symbol>
+<symbol id="ic-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/><path d="M14.5 9.2a3 3 0 0 0-2.5-1.2c-1.4 0-2.4.8-2.4 1.9 0 2.7 5 1.3 5 4 0 1.2-1.1 2.1-2.6 2.1a3 3 0 0 1-2.6-1.3"/><path d="M12 6.4v11.2"/>
+</symbol>
+<symbol id="ic-case" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="2.5" y="7" width="19" height="13" rx="2"/><path d="M8.5 7V5.5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2V7"/><path d="M2.5 12.5h19"/>
+</symbol>
+<symbol id="ic-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/>
+</symbol>
+<symbol id="ic-build" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3.5 20.5h17"/><path d="M5.5 20.5V5a1.5 1.5 0 0 1 1.5-1.5h6A1.5 1.5 0 0 1 14.5 5v15.5"/><path d="M14.5 10H18a1.5 1.5 0 0 1 1.5 1.5v9"/><path d="M8.5 7.5h3M8.5 11h3M8.5 14.5h3"/>
+</symbol>
+<symbol id="ic-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2.5 3.5h2.2l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.1a1.6 1.6 0 0 0 1.6-1.2l1.6-6.3H5.6"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/>
+</symbol>
+<symbol id="ic-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 3.5c3.5 1.5 6 5 6.5 9.5l-4 3.5-6-6 3.5-4Z"/><path d="M9.5 10.5 5 12l2 2.5"/><path d="m13.5 14.5 1.5 4.5-2.5-2"/><path d="M6.5 17.5c-1 1-1.2 3-1.2 3s2-.2 3-1.2a1.4 1.4 0 0 0-1.8-1.8Z"/>
+</symbol>
+<symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m4 12.5 5.5 5.5L20 6"/>
+</symbol>
+<symbol id="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/>
+</symbol>
+<symbol id="ic-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 12h15"/><path d="m13 6 6 6-6 6"/>
+</symbol>
+<symbol id="ic-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6.5 17.5 17.5 6.5"/><path d="M8.5 6.5h9v9"/>
+</symbol>
+<symbol id="ic-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 3 10.5 13.5"/><path d="M21 3l-6.8 18-3.7-7.5L3 9.8 21 3Z"/>
+</symbol>
+<symbol id="ic-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3.5 3.5v17h17"/><path d="M7.5 16v-4M12 16V8M16.5 16v-6"/>
+</symbol>
+<symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3 4.5 6v6c0 4.5 3.2 7.9 7.5 9 4.3-1.1 7.5-4.5 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/>
+</symbol>
+<symbol id="ic-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3.5 7.5A2 2 0 0 1 5.5 5.5H18a1.5 1.5 0 0 1 1.5 1.5v1.5"/><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><circle cx="16" cy="13.5" r="1.2"/>
+</symbol>
+<symbol id="ic-fb" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.4-.13-2.38 0-4.01 1.45-4.01 4.12v2.3H7.6V13h2.69v8h3.21Z"/></symbol>
+<symbol id="ic-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.1" cy="6.9" r="1.1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="ic-in" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H4V20h2.94V8.5ZM5.47 3.5A1.7 1.7 0 1 0 5.5 6.9a1.7 1.7 0 0 0-.03-3.4ZM20 13.66c0-3.2-1.71-4.7-4-4.7a3.45 3.45 0 0 0-3.13 1.72V8.5H9.94V20h2.94v-6.09c0-1.6.3-3.16 2.29-3.16 1.96 0 1.99 1.84 1.99 3.26V20H20v-6.34Z"/></symbol>
+<symbol id="ic-yt" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15.1V8.9l5.2 3.1-5.2 3.1Z"/></symbol>
+<symbol id="ic-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.4 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.2 8.2 0 0 1-2.4-1.48 9 9 0 0 1-1.66-2.07c-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.93.96-3.47-.23-.36a9.4 9.4 0 0 1 14.6-11.6 9.34 9.34 0 0 1 2.75 6.65 9.4 9.4 0 0 1-9.36 9.37ZM20.5 3.5A11.2 11.2 0 0 0 2.7 17.1L1.1 23l6.05-1.58a11.2 11.2 0 0 0 5.35 1.36h.01a11.2 11.2 0 0 0 8.03-19.1Z"/></symbol>
+</svg>
+
+<div class="progress" id="progress"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a href="#" class="nav__logo" aria-label="Aspire Institute of Technology">
+      <img src="assets/logo.png" alt="AiT — Aspire Institute of Technology" />
+    </a>
+
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#why" data-i18n="nav.why">Why AiT</a></li>
+      <li><a href="#courses" data-i18n="nav.courses">Programmes</a></li>
+      <li><a href="#journey" data-i18n="nav.how">Method</a></li>
+      <li><a href="#stories" data-i18n="nav.stories">Outcomes</a></li>
+      <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+
+    <div class="nav__right">
+      <div class="seg" id="seg">
+        <span class="seg__pill" id="segPill"></span>
+        <button class="seg__btn on" data-lang="en">EN</button>
+        <button class="seg__btn" data-lang="ur">اردو</button>
+      </div>
+      <a href="#enroll" class="btn btn--primary" data-magnetic style="--bh:44px;padding:0 22px;font-size:14px" data-i18n="nav.enroll">Apply Now</a>
+      <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__grid"></div>
+  <div class="hero__glow"></div>
+  <svg class="hero__circuit" viewBox="0 0 900 900" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <path d="M900 150H660l-40 40H430"/>
+    <path d="M900 260H720l-52 52H505l-38 38H300"/>
+    <path d="M900 400H760l-46 46H560"/>
+    <path d="M900 520H700l-40 40H470l-44 44H250"/>
+    <path d="M900 650H780l-48 48H540"/>
+    <path d="M660 190v120M505 312v160M714 446v180M660 560v130"/>
+    <circle cx="660" cy="190" r="4"/><circle cx="505" cy="312" r="4"/>
+    <circle cx="714" cy="446" r="4"/><circle cx="660" cy="560" r="4"/>
+    <circle cx="430" cy="190" r="4"/><circle cx="300" cy="350" r="4"/>
+    <circle cx="560" cy="446" r="4"/><circle cx="250" cy="604" r="4"/>
+    <circle class="node-ring" cx="660" cy="190" r="11"/>
+    <circle class="node-ring" cx="714" cy="446" r="11"/>
+    <circle class="node-ring" cx="300" cy="350" r="11"/>
+  </svg>
+
+  <div class="container hero__in">
+    <div class="hero__top">
+      <div>
+        <div class="hero__eyebrow" data-rv>
+          <span class="pulse"></span>
+          <span data-i18n="hero.eyebrow">Pakistan's First Internationally Certified AI Institute</span>
+        </div>
+
+        <h1 class="h-display" id="heroH1" data-i18n-html="hero.h1">
+          <span class="ln" style="--i:0"><i>Degree se</i></span>
+          <span class="ln" style="--i:1"><i>zyada,</i></span>
+          <span class="ln" style="--i:2"><i><em>skill bolti hai</em></i></span>
+        </h1>
+
+        <p class="lede lede--inv hero__lede" data-rv style="--i:3" data-i18n="hero.lede">Companies ab degree nahi, talent poochti hain. Ghar baithe seekho, international certificate hasil karo, aur khud AI-powered Pakistan ka hissa bano.</p>
+
+        <div class="hero__cta" data-rv style="--i:4">
+          <a href="#courses" class="btn btn--primary" data-magnetic>
+            <span data-i18n="hero.cta1">Explore Programmes</span>
+            <svg><use href="#ic-arr"/></svg>
+          </a>
+          <a href="#enroll" class="tlink" data-i18n-html="hero.cta2">Book free counseling <svg><use href="#ic-arr"/></svg></a>
+        </div>
+      </div>
+
+      <aside class="hero__aside" data-rv style="--i:5">
+        <div class="hero__urdu"><span class="ai">Ai</span> سے بڑھے گا پاکستان</div>
+        <ul class="creds">
+          <li><span class="k">01</span><span data-i18n="hero.c1">Globally recognised certification</span></li>
+          <li><span class="k">02</span><span data-i18n="hero.c2">24/7 personal AI mentor</span></li>
+          <li><span class="k">03</span><span data-i18n="hero.c3">Client hunting until you earn</span></li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="hero__stats">
+      <div class="hstat" data-rv style="--i:0">
+        <div class="hstat__v"><span data-count="4200">0</span><span class="suf">+</span></div>
+        <div class="hstat__k" data-i18n="stat.l1">Students enrolled</div>
+      </div>
+      <div class="hstat" data-rv style="--i:1">
+        <div class="hstat__v"><span class="pre">PKR</span><span data-count="38">0</span><span class="suf">M+</span></div>
+        <div class="hstat__k" data-i18n="stat.l2">Total student earnings</div>
+      </div>
+      <div class="hstat" data-rv style="--i:2">
+        <div class="hstat__v"><span data-count="92">0</span><span class="suf">%</span></div>
+        <div class="hstat__k" data-i18n="stat.l3">Placement success rate</div>
+      </div>
+      <div class="hstat" data-rv style="--i:3">
+        <div class="hstat__v">24/7</div>
+        <div class="hstat__k" data-i18n="stat.l4">AI support, always on</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <div class="marquee__set">
+      <span>n8n</span><span>Zapier</span><span>Python</span><span>OpenAI</span><span>LangChain</span><span>Next.js</span><span>React</span><span>Upwork</span><span>Fiverr</span><span>Make</span><span>Supabase</span><span>Machine Learning</span>
+    </div>
+    <div class="marquee__set">
+      <span>n8n</span><span>Zapier</span><span>Python</span><span>OpenAI</span><span>LangChain</span><span>Next.js</span><span>React</span><span>Upwork</span><span>Fiverr</span><span>Make</span><span>Supabase</span><span>Machine Learning</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TRUST ============ -->
+<section class="trust">
+  <div class="container">
+    <div class="trust__head">
+      <div>
+        <div class="sec-index" data-rv><b>00</b><span data-i18n="trust.ix">Backed by</span></div>
+        <h2 class="h-lg" data-rv style="--i:1" data-i18n-html="trust.title">A project of <em>Aspire Group Pakistan</em></h2>
+      </div>
+      <p class="lede" data-rv style="--i:2;max-width:40ch" data-i18n="trust.sub">Eight years, a quarter of a million students, and one of the country's largest college networks — now building Pakistan's technology talent.</p>
+    </div>
+    <div class="trust__grid">
+      <div class="tstat" data-rv style="--i:0"><div class="tstat__v">250,000<span>+</span></div><div class="tstat__k" data-i18n="trust.t1">Students educated</div></div>
+      <div class="tstat" data-rv style="--i:1"><div class="tstat__v">8<span>+</span></div><div class="tstat__k" data-i18n="trust.t2">Years of excellence</div></div>
+      <div class="tstat" data-rv style="--i:2"><div class="tstat__v">10<span>+</span></div><div class="tstat__k" data-i18n="trust.t3">Campuses nationwide</div></div>
+      <div class="tstat" data-rv style="--i:3"><div class="tstat__v">Top 3</div><div class="tstat__k" data-i18n="trust.t4">College network</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="sec" id="why">
+  <div class="container why__wrap">
+    <aside class="why__aside">
+      <div class="sec-index" data-rv><b>01</b><span data-i18n="why.ix">Why AiT</span></div>
+      <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="why.title">Not just a certificate — <em>an entire career system</em></h2>
+      <p class="lede" data-rv style="--i:2" data-i18n="why.sub">Six things the market isn't giving you anywhere else. From your first lesson to your first paid client, we stay on the line.</p>
+    </aside>
+
+    <div class="vlist">
+      <article class="vrow" data-rv style="--i:0">
+        <div class="vrow__i">01</div>
+        <div class="vrow__b">
+          <span class="vrow__ic"><svg><use href="#ic-cert"/></svg></span>
+          <div><h3 data-i18n="why.f1h">International certification</h3><p data-i18n="why.f1p">A globally accepted certificate that opens the gate to remote jobs and freelancing platforms.</p></div>
+        </div>
+      </article>
+      <article class="vrow" data-rv style="--i:1">
+        <div class="vrow__i">02</div>
+        <div class="vrow__b">
+          <span class="vrow__ic"><svg><use href="#ic-tools"/></svg></span>
+          <div><h3 data-i18n="why.f2h">A-to-Z practical training</h3><p data-i18n="why.f2p">Not theory. Real, client-shaped projects from the first week onward.</p></div>
+        </div>
+      </article>
+      <article class="vrow" data-rv style="--i:2">
+        <div class="vrow__i">03</div>
+        <div class="vrow__b">
+          <span class="vrow__ic"><svg><use href="#ic-target"/></svg></span>
+          <div><h3 data-i18n="why.f3h">Client hunting support</h3><p data-i18n="why.f3p">We stay with you through Fiverr, Upwork and LinkedIn until the first client actually lands.</p></div>
+        </div>
+      </article>
+      <article class="vrow" data-rv style="--i:3">
+        <div class="vrow__i">04</div>
+        <div class="vrow__b">
+          <span class="vrow__ic"><svg><use href="#ic-spark"/></svg></span>
+          <div><h3 data-i18n="why.f4h">A 24/7 personal AI assistant</h3><p data-i18n="why.f4p">Help at any hour — from drafting a proposal to handling a difficult client message.</p></div>
+        </div>
+      </article>
+      <article class="vrow" data-rv style="--i:4">
+        <div class="vrow__i">05</div>
+        <div class="vrow__b">
+          <span class="vrow__ic"><svg><use href="#ic-mentor"/></svg></span>
+          <div><h3 data-i18n="why.f5h">Mentors who still ship</h3><p data-i18n="why.f5p">Practitioners working in the market today — not lecturers reading from slides.</p></div>
+        </div>
+      </article>
+      <article class="vrow" data-rv style="--i:5">
+        <div class="vrow__i">06</div>
+        <div class="vrow__b">
+          <span class="vrow__ic"><svg><use href="#ic-earn"/></svg></span>
+          <div><h3 data-i18n="why.f6h">Earn while you learn</h3><p data-i18n="why.f6p">Start earning during the course. No waiting four years for permission.</p></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARISON ============ -->
+<section class="sec sec--ink">
+  <div class="container">
+    <div class="cmp__head">
+      <div>
+        <div class="sec-index sec-index--inv" data-rv><b>02</b><span data-i18n="cmp.ix">The comparison</span></div>
+        <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="cmp.title">Four years and lakhs of rupees, <em>or six months and a skill</em></h2>
+      </div>
+    </div>
+
+    <div data-rv style="--i:2">
+      <table class="ctable">
+        <thead>
+          <tr><th></th><th data-i18n="cmp.th2">Traditional degree</th><th data-i18n="cmp.th3">AiT certification</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-i18n="cmp.r1">Duration</td><td data-i18n="cmp.r1a">4 years</td><td data-i18n="cmp.r1b">2–6 months</td></tr>
+          <tr><td data-i18n="cmp.r2">Cost</td><td data-i18n="cmp.r2a">Lakhs of rupees</td><td data-i18n="cmp.r2b">Affordable, in instalments</td></tr>
+          <tr><td data-i18n="cmp.r3">Focus</td><td data-i18n="cmp.r3a">Theory-heavy</td><td data-i18n="cmp.r3b">100% practical skill</td></tr>
+          <tr><td data-i18n="cmp.r4">Job support</td>
+              <td data-i18n-html="cmp.r4a"><span class="mk mk--n"><svg viewBox="0 0 24 24" width="13" height="13"><use href="#ic-x"/></svg></span>None</td>
+              <td data-i18n-html="cmp.r4b"><span class="mk mk--y"><svg viewBox="0 0 24 24" width="13" height="13"><use href="#ic-check"/></svg></span>Client hunting until you land one</td></tr>
+          <tr><td data-i18n="cmp.r5">Earning starts</td><td data-i18n="cmp.r5a">After graduation</td><td data-i18n="cmp.r5b">During the course</td></tr>
+          <tr><td data-i18n="cmp.r6">Recognition</td><td data-i18n="cmp.r6a">Local</td><td data-i18n="cmp.r6b">International</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="cmp__close" data-rv style="--i:3" data-i18n-html="cmp.close">A degree is one thing. A certificate is a <em>gateway</em>. Without skill, neither one pays.</p>
+  </div>
+</section>
+
+<!-- ============ COURSES ============ -->
+<section class="sec" id="courses">
+  <div class="container">
+    <div class="courses__head">
+      <div>
+        <div class="sec-index" data-rv><b>03</b><span data-i18n="courses.ix">Programmes</span></div>
+        <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="courses.title">Built for what the market <em>is hiring for now</em></h2>
+      </div>
+      <div class="filters" data-rv style="--i:2">
+        <button class="on" data-filter="all" data-i18n="tab.all">All</button>
+        <button data-filter="short" data-i18n="tab.short">2–3 Months</button>
+        <button data-filter="mid" data-i18n="tab.mid">5–6 Months</button>
+      </div>
+    </div>
+
+    <div class="cgrid" id="cgrid">
+      <article class="card" data-cat="short" data-rv style="--i:0">
+        <div class="card__top"><span class="card__i">01</span><span class="card__tag card__tag--hot" data-i18n="tag.hot">In demand</span></div>
+        <h3>n8n &amp; Zapier Automation</h3>
+        <p data-i18n="cs1.p">Design AI agents and workflows that run a business's operations without a human in the loop.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="cs1.e">Automation gigs · Upwork &amp; Fiverr</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card" data-cat="short" data-rv style="--i:1">
+        <div class="card__top"><span class="card__i">02</span><span class="card__tag" data-i18n="badge.short">2–3 Months</span></div>
+        <h3>AI Chatbot Development</h3>
+        <p data-i18n="cs2.p">Build smart assistants that handle customer support and close sales around the clock.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="cs2.e">Local &amp; international clients</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card" data-cat="short" data-rv style="--i:2">
+        <div class="card__top"><span class="card__i">03</span><span class="card__tag" data-i18n="badge.short">2–3 Months</span></div>
+        <h3>AI Voice Agents</h3>
+        <p data-i18n="cs3.p">Develop voice assistants that answer calls and resolve queries autonomously.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="cs3.e">Voice automation for agencies</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card" data-cat="short" data-rv style="--i:0">
+        <div class="card__top"><span class="card__i">04</span><span class="card__tag" data-i18n="badge.short">2–3 Months</span></div>
+        <h3>AI Lead Generation</h3>
+        <p data-i18n="cs4.p">Pull qualified leads with AI tooling and run outreach campaigns that actually convert.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="cs4.e">Lead-gen retainers</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card" data-cat="short" data-rv style="--i:1">
+        <div class="card__top"><span class="card__i">05</span><span class="card__tag" data-i18n="badge.short">2–3 Months</span></div>
+        <h3>Prompt Engineering for Business</h3>
+        <p data-i18n="cs5.p">Put AI to work on real commercial problems — and charge properly for the result.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="cs5.e">AI consulting &amp; services</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card" data-cat="short" data-rv style="--i:2">
+        <div class="card__top"><span class="card__i">06</span><span class="card__tag" data-i18n="badge.short">2–3 Months</span></div>
+        <h3>Freelancing with AI</h3>
+        <p data-i18n="cs6.p">Client hunting mastery — profile, proposals, negotiation, and the first order in hand.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="cs6.e">Your first client, supported</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+
+      <article class="card is-hidden" data-cat="mid" data-rv style="--i:0">
+        <div class="card__top"><span class="card__i">07</span><span class="card__tag card__tag--hot" data-i18n="tag.hot">In demand</span></div>
+        <h3>Agentic AI Engineering</h3>
+        <p data-i18n="mid1.p">Advanced autonomous agents that run genuine business workflows end to end.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="mid1.e">High-ticket international work</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card is-hidden" data-cat="mid" data-rv style="--i:1">
+        <div class="card__top"><span class="card__i">08</span><span class="card__tag" data-i18n="badge.mid">5–6 Months</span></div>
+        <h3>Full Stack Development with AI</h3>
+        <p data-i18n="mid2.p">Modern web applications, front to back, built with an AI-assisted workflow throughout.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="mid2.e">Dev roles &amp; freelance builds</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card is-hidden" data-cat="mid" data-rv style="--i:2">
+        <div class="card__top"><span class="card__i">09</span><span class="card__tag" data-i18n="badge.mid">5–6 Months</span></div>
+        <h3>Python &amp; Generative AI</h3>
+        <p data-i18n="mid3.p">From Python fundamentals to shipping generative AI applications — the full developer path.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="mid3.e">AI developer roles, remote or onsite</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card is-hidden" data-cat="mid" data-rv style="--i:0">
+        <div class="card__top"><span class="card__i">10</span><span class="card__tag" data-i18n="badge.mid">5–6 Months</span></div>
+        <h3>Marketing Automation with AI</h3>
+        <p data-i18n="mid4.p">Automate funnels and campaigns with AI, and report results a client will pay to keep.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="mid4.e">Marketing automation retainers</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card is-hidden" data-cat="mid" data-rv style="--i:1">
+        <div class="card__top"><span class="card__i">11</span><span class="card__tag" data-i18n="badge.mid">5–6 Months</span></div>
+        <h3>Data Science &amp; Machine Learning</h3>
+        <p data-i18n="mid5.p">Extract insight from data and train models that solve problems businesses care about.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="mid5.e">Data &amp; ML roles in tech</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+      <article class="card is-hidden" data-cat="mid" data-rv style="--i:2">
+        <div class="card__top"><span class="card__i">12</span><span class="card__tag" data-i18n="badge.mid">5–6 Months</span></div>
+        <h3>E-commerce &amp; AI Operations</h3>
+        <p data-i18n="mid6.p">Launch and scale online stores with product, ads and operations automated by AI.</p>
+        <div class="card__foot"><span class="card__earn" data-i18n="mid6.e">Run your own store, or clients'</span><span class="card__go"><svg><use href="#ic-diag"/></svg></span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="sec journey" id="journey">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-index" data-rv><b>04</b><span data-i18n="journey.ix">The method</span></div>
+      <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="journey.title">From first lesson <em>to first payment</em></h2>
+    </div>
+
+    <div class="steps" id="steps">
+      <div class="step" data-rv style="--i:0">
+        <div class="step__dot"><svg><use href="#ic-book"/></svg></div>
+        <span class="step__i">Step 01</span>
+        <h3 data-i18n="step1h">Learn</h3><p data-i18n="step1p">Build the foundation with mentors who work in the field.</p>
+      </div>
+      <div class="step" data-rv style="--i:1">
+        <div class="step__dot"><svg><use href="#ic-code"/></svg></div>
+        <span class="step__i">Step 02</span>
+        <h3 data-i18n="step2h">Practise</h3><p data-i18n="step2p">Work on real, client-shaped projects — not exercises.</p>
+      </div>
+      <div class="step" data-rv style="--i:2">
+        <div class="step__dot"><svg><use href="#ic-folder"/></svg></div>
+        <span class="step__i">Step 03</span>
+        <h3 data-i18n="step3h">Portfolio</h3><p data-i18n="step3p">Assemble proof of work that a buyer can judge in ten seconds.</p>
+      </div>
+      <div class="step" data-rv style="--i:3">
+        <div class="step__dot"><svg><use href="#ic-target"/></svg></div>
+        <span class="step__i">Step 04</span>
+        <h3 data-i18n="step4h">Find clients</h3><p data-i18n="step4p">Hunt your first client with AI and a mentor beside you.</p>
+      </div>
+      <div class="step" data-rv style="--i:4">
+        <div class="step__dot"><svg><use href="#ic-coin"/></svg></div>
+        <span class="step__i">Step 05</span>
+        <h3 data-i18n="step5h">Earn</h3><p data-i18n="step5p">Get paid for the skill — and keep raising your rate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI ASSISTANT ============ -->
+<section class="sec sec--ink">
+  <div class="container ai__wrap">
+    <div>
+      <div class="sec-index sec-index--inv" data-rv><b>05</b><span data-i18n="ai.ix">Always on</span></div>
+      <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="ai.title">A mentor in your pocket, <em>at three in the morning</em></h2>
+      <p class="lede lede--inv" data-rv style="--i:2" data-i18n="ai.sub">Writing a proposal, replying to a client, or stuck on an assignment — the AiT assistant answers in Urdu or English, whenever you need it.</p>
+      <ul class="ai__list" data-rv style="--i:3">
+        <li><svg><use href="#ic-check"/></svg><span data-i18n="ai.li1">Draft client proposals and cover letters</span></li>
+        <li><svg><use href="#ic-check"/></svg><span data-i18n="ai.li2">Instant help on assignments and projects</span></li>
+        <li><svg><use href="#ic-check"/></svg><span data-i18n="ai.li3">Prepare for interviews and client calls</span></li>
+        <li><svg><use href="#ic-check"/></svg><span data-i18n="ai.li4">Guidance in both Urdu and English</span></li>
+      </ul>
+    </div>
+
+    <div class="chat" data-rv style="--i:2">
+      <div class="chat__bar">
+        <div class="chat__av">AI</div>
+        <div class="chat__id"><b data-i18n="chat.name">AiT Assistant</b><span data-i18n="chat.status">Online</span></div>
+      </div>
+      <div class="chat__body">
+        <div class="bub bub--me" data-i18n="chat.b1">Is Fiverr client ko proposal kaise likhun?</div>
+        <div class="bub bub--ai" data-i18n-html="chat.b2"><b>AiT Assistant</b>Here's a draft you can send as-is: "I noticed you need an AI chatbot for customer support. I've built 12+ chatbots that cut response time by 60%. I can deliver a working demo in 3 days…"</div>
+        <div class="bub bub--me" data-i18n="chat.b3">Perfect. Aur pricing kya rakhun?</div>
+        <div class="bub bub--ai"><span class="typing"><i></i><i></i><i></i></span></div>
+      </div>
+      <div class="chat__foot">
+        <div class="chat__in" data-i18n="chat.input">Ask anything…</div>
+        <div class="chat__send"><svg><use href="#ic-send"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUTCOMES ============ -->
+<section class="sec">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-index" data-rv><b>06</b><span data-i18n="ind.ix">Where it leads</span></div>
+      <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="ind.title">Five doors this <em>opens</em></h2>
+    </div>
+    <div class="olist">
+      <a href="#enroll" class="orow" data-rv style="--i:0"><span class="orow__i">01</span><span class="orow__ic"><svg><use href="#ic-case"/></svg></span><h3 data-i18n="ind1">Freelance marketplaces</h3><span class="orow__go"><svg><use href="#ic-arr"/></svg></span></a>
+      <a href="#enroll" class="orow" data-rv style="--i:1"><span class="orow__i">02</span><span class="orow__ic"><svg><use href="#ic-globe"/></svg></span><h3 data-i18n="ind2">International remote roles</h3><span class="orow__go"><svg><use href="#ic-arr"/></svg></span></a>
+      <a href="#enroll" class="orow" data-rv style="--i:2"><span class="orow__i">03</span><span class="orow__ic"><svg><use href="#ic-build"/></svg></span><h3 data-i18n="ind3">Software houses &amp; agencies</h3><span class="orow__go"><svg><use href="#ic-arr"/></svg></span></a>
+      <a href="#enroll" class="orow" data-rv style="--i:3"><span class="orow__i">04</span><span class="orow__ic"><svg><use href="#ic-cart"/></svg></span><h3 data-i18n="ind4">E-commerce businesses</h3><span class="orow__go"><svg><use href="#ic-arr"/></svg></span></a>
+      <a href="#enroll" class="orow" data-rv style="--i:4"><span class="orow__i">05</span><span class="orow__ic"><svg><use href="#ic-rocket"/></svg></span><h3 data-i18n="ind5">Your own agency</h3><span class="orow__go"><svg><use href="#ic-arr"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENTORS ============ -->
+<section class="sec sec--paper2">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-index" data-rv><b>07</b><span data-i18n="teach.ix">The faculty</span></div>
+      <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="teach.title">Learn from people <em>who still earn from it</em></h2>
+    </div>
+    <div class="mgrid">
+      <div class="mentor" data-rv style="--i:0"><div class="mentor__av">AH</div><h3>Ahmed Hassan</h3><div class="mentor__role" data-i18n="role1">AI Automation</div><div class="mentor__spec">n8n · Zapier · AI Agents</div><div class="mentor__exp" data-i18n="exp1">7+ years in industry</div></div>
+      <div class="mentor" data-rv style="--i:1"><div class="mentor__av">SK</div><h3>Sara Khan</h3><div class="mentor__role" data-i18n="role2">Full Stack</div><div class="mentor__spec">React · Node · AI Integration</div><div class="mentor__exp" data-i18n="exp2">6+ years in industry</div></div>
+      <div class="mentor" data-rv style="--i:2"><div class="mentor__av">BA</div><h3>Bilal Ahmed</h3><div class="mentor__role" data-i18n="role3">Data Science</div><div class="mentor__spec">Python · ML · Generative AI</div><div class="mentor__exp" data-i18n="exp3">8+ years in industry</div></div>
+      <div class="mentor" data-rv style="--i:3"><div class="mentor__av">FM</div><h3>Fatima Malik</h3><div class="mentor__role" data-i18n="role4">Freelance Coach</div><div class="mentor__spec">Client hunting · Upwork Top-Rated</div><div class="mentor__exp" data-i18n="exp4">5+ years freelancing</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORIES ============ -->
+<section class="sec stories" id="stories">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-index sec-index--inv" data-rv><b>08</b><span data-i18n="succ.ix">Outcomes</span></div>
+      <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="succ.title">The proof is <em>what they earned</em></h2>
+    </div>
+    <div class="sgrid">
+      <article class="story story--lead" data-rv style="--i:0">
+        <p class="story__q" data-i18n="story1.p">My first Fiverr order landed in month two — a chatbot project. The AI assistant wrote the proposal with me, line by line.</p>
+        <div class="story__by"><span class="story__av">AR</span><div><b>Ali Raza, 19</b><span data-i18n="story1.role">AI Chatbot Development</span></div><span class="story__amt">$150</span></div>
+      </article>
+      <article class="story" data-rv style="--i:1">
+        <p class="story__q" data-i18n="story2.p">After the automation course I now manage workflows for two international clients — from home.</p>
+        <div class="story__by"><span class="story__av">HN</span><div><b>Hina Noor, 22</b><span data-i18n="story2.role">n8n + Zapier</span></div><span class="story__amt">$400/mo</span></div>
+      </article>
+      <article class="story" data-rv style="--i:2">
+        <p class="story__q" data-i18n="story3.p">A local software house hired me during the Full Stack course. I had the job before I had the degree.</p>
+        <div class="story__by"><span class="story__av">US</span><div><b>Usman Shah, 21</b><span data-i18n="story3.role">Full Stack Web Development</span></div><span class="story__amt">$1,200</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARENTS ============ -->
+<section class="sec">
+  <div class="container parents__wrap">
+    <div class="parents__panel" data-rv>
+      <div class="ur">بچے کا محفوظ اور منافع بخش مستقبل</div>
+      <h3 data-i18n="parents.card.h">For parents</h3>
+      <p data-i18n="parents.card.p">A safer, more profitable future than a four-year degree — at a fraction of the cost, with a real skill at the end of it.</p>
+    </div>
+    <div>
+      <div class="sec-index" data-rv><b>09</b><span data-i18n="parents.ix">For families</span></div>
+      <h2 class="h-lg" data-rv style="--i:1" data-i18n-html="parents.title">Your child's future, <em>in your confidence</em></h2>
+      <ul class="plist" data-rv style="--i:2">
+        <li><span class="plist__ic"><svg><use href="#ic-shield"/></svg></span><div><h4 data-i18n="parents.p1h">A skill-based career</h4><p data-i18n="parents.p1p">Built on what the market actually pays for, not on theory.</p></div></li>
+        <li><span class="plist__ic"><svg><use href="#ic-chart"/></svg></span><div><h4 data-i18n="parents.p2h">Transparent progress</h4><p data-i18n-html="parents.p2p">Track your child's progress yourself in the Parent Portal <em>(coming soon)</em>.</p></div></li>
+        <li><span class="plist__ic"><svg><use href="#ic-wallet"/></svg></span><div><h4 data-i18n="parents.p3h">Affordable fee</h4><p data-i18n="parents.p3p">Far less than university, with instalment plans available.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec sec--paper2" id="faq">
+  <div class="container faq__wrap">
+    <aside>
+      <div class="sec-index" data-rv><b>10</b><span data-i18n="faq.ix">Questions</span></div>
+      <h2 class="h-lg" data-rv style="--i:1" data-i18n-html="faq.title">Everything you're <em>about to ask</em></h2>
+    </aside>
+    <div class="faq__list" id="faqList">
+      <div class="qa" data-rv style="--i:0"><button class="qa__q"><span class="qa__i">01</span><span class="qa__t" data-i18n="faq.q1">What is the fee structure?</span><span class="qa__sign"></span></button><div class="qa__a"><p data-i18n="faq.a1">Each programme carries a fee well below a university degree, with instalment plans available. You'll get exact figures in your free counseling session.</p></div></div>
+      <div class="qa" data-rv style="--i:1"><button class="qa__q"><span class="qa__i">02</span><span class="qa__t" data-i18n="faq.q2">Are classes online or on campus?</span><span class="qa__sign"></span></button><div class="qa__a"><p data-i18n="faq.a2">Primarily online so you can learn from home, with hybrid support available at selected campuses.</p></div></div>
+      <div class="qa" data-rv style="--i:2"><button class="qa__q"><span class="qa__i">03</span><span class="qa__t" data-i18n="faq.q3">Is the certificate internationally valid?</span><span class="qa__sign"></span></button><div class="qa__a"><p data-i18n="faq.a3">Yes. The AiT certificate is internationally recognised and strengthens your credibility for remote roles and on global freelancing platforms.</p></div></div>
+      <div class="qa" data-rv style="--i:3"><button class="qa__q"><span class="qa__i">04</span><span class="qa__t" data-i18n="faq.q4">Do I need a laptop?</span><span class="qa__sign"></span></button><div class="qa__a"><p data-i18n="faq.a4">A laptop is recommended for the practical work. If that's a constraint, raise it in your counseling session and we'll discuss the options.</p></div></div>
+      <div class="qa" data-rv style="--i:4"><button class="qa__q"><span class="qa__i">05</span><span class="qa__t" data-i18n="faq.q5">Is there an age limit?</span><span class="qa__sign"></span></button><div class="qa__a"><p data-i18n="faq.a5">No strict limit. Students, graduates and working professionals all enrol with us.</p></div></div>
+      <div class="qa" data-rv style="--i:5"><button class="qa__q"><span class="qa__i">06</span><span class="qa__t" data-i18n="faq.q6">Are instalments available?</span><span class="qa__sign"></span></button><div class="qa__a"><p data-i18n="faq.a6">Yes — flexible instalment plans, so the fee never becomes a burden on your household.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="sec cta" id="enroll">
+  <div class="cta__grid"></div>
+  <div class="cta__glow"></div>
+  <div class="container cta__in">
+    <div class="sec-index sec-index--inv" style="justify-content:center" data-rv><b>—</b><span data-i18n="cta.ix">Limited seats</span></div>
+    <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="cta.title">The next batch starts <em>very soon</em></h2>
+    <p class="lede lede--inv" data-rv style="--i:2" data-i18n="cta.p">Start the journey from skill to income today. Book a free career counseling session and plan your route.</p>
+
+    <div class="countdown" id="countdown" data-rv style="--i:3">
+      <div class="cd"><div class="cd__v" data-cd="days">00</div><div class="cd__k" data-i18n="cd.days">Days</div></div>
+      <div class="cd"><div class="cd__v" data-cd="hours">00</div><div class="cd__k" data-i18n="cd.hours">Hours</div></div>
+      <div class="cd"><div class="cd__v" data-cd="mins">00</div><div class="cd__k" data-i18n="cd.mins">Minutes</div></div>
+      <div class="cd"><div class="cd__v" data-cd="secs">00</div><div class="cd__k" data-i18n="cd.secs">Seconds</div></div>
+    </div>
+
+    <div class="cta__btns" data-rv style="--i:4">
+      <a href="#" class="btn btn--primary" data-magnetic><span data-i18n="cta.btn1">Apply Now</span><svg><use href="#ic-arr"/></svg></a>
+      <a href="#" class="btn btn--ghost" data-magnetic data-i18n="cta.btn2">Free Career Counseling</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="container">
+    <div class="foot__grid">
+      <div>
+        <img src="assets/logo.png" alt="AiT — Aspire Institute of Technology" class="foot__logo" />
+        <p class="foot__desc" data-i18n="footer.desc">Pakistan's first internationally certified AI &amp; tech skills institute. Learn, practise, and earn from your skill — from home.</p>
+        <p class="foot__ur"><span class="ai">Ai</span> سے بڑھے گا پاکستان</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.h1">Navigate</h4>
+        <ul>
+          <li><a href="#courses" data-i18n="fl1">Programmes</a></li>
+          <li><a href="#why" data-i18n="fl2">Why AiT</a></li>
+          <li><a href="#stories" data-i18n="fl3">Outcomes</a></li>
+          <li><a href="#faq" data-i18n="fl4">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.h2">Portals</h4>
+        <ul>
+          <li><a href="#" data-i18n="pl1">Student</a></li>
+          <li><a href="#" data-i18n="pl2">Staff</a></li>
+          <li><a href="#" data-i18n="pl3">Admin</a></li>
+          <li><a href="#" data-i18n-html="pl4">Parent <em>(soon)</em></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.h3">Contact</h4>
+        <ul>
+          <li><a href="https://www.aspireit.edu.pk">aspireit.edu.pk</a></li>
+          <li><a href="#" data-i18n="c2">Get in touch</a></li>
+          <li><a href="#" data-i18n="c3">WhatsApp</a></li>
+        </ul>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg><use href="#ic-fb"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg><use href="#ic-ig"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg><use href="#ic-in"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg><use href="#ic-yt"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="foot__base">
+      <p data-i18n="footer.copy">© 2026 Aspire Institute of Technology — a project of Aspire Group Pakistan</p>
+      <p class="pk" data-i18n="footer.pk">#Gokamao — building a better Pakistan through AI</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="wa" aria-label="Chat on WhatsApp"><svg><use href="#ic-wa"/></svg></a>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
