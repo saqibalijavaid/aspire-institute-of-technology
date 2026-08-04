@@ -18,8 +18,9 @@
 # Dependencies & build output (none today; guards future work)
 node_modules/
 dist/
-.env
-.env.*
+
+# Environment / secrets
+.env*
 !.env.example
 
 # Logs
