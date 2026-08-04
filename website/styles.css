@@ -153,12 +153,14 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 
+/* Leading has to clear a descender sitting above an ascender — the serif
+   italic accent runs 1.06em, so the tightest safe setting is a little over 1. */
 .h-display {
   font-size: clamp(42px, 7.4vw, 104px);
-  line-height: .96;
+  line-height: 1.08;
   letter-spacing: -.045em;
 }
-.h-xl { font-size: clamp(34px, 5vw, 62px); line-height: 1.02; }
+.h-xl { font-size: clamp(34px, 5vw, 62px); line-height: 1.08; }
 .h-lg { font-size: clamp(26px, 3.2vw, 40px); line-height: 1.08; letter-spacing: -.03em; }
 
 /* Serif italic accent — carries the emotional half of every headline */
@@ -1308,11 +1310,21 @@ em, .em {
 /* ============================================================
    REVEAL SYSTEM — masked line rise
    ============================================================ */
-.ln { display: block; overflow: hidden; }
+/* The mask clips at the padding edge, and .h-display runs a tight .96
+   line-height — so descenders (g, y, comma) fall outside the line box and get
+   cut. Pad the mask to cover them and pull the same amount back off the
+   margin, leaving the typographic rhythm unchanged. The rise then has to start
+   below the padded edge, hence the matching offset in the transform. */
+.ln {
+  display: block;
+  overflow: hidden;
+  padding-bottom: .22em;
+  margin-bottom: -.22em;
+}
 .ln > i {
   display: block;
   font-style: inherit;
-  transform: translateY(102%);
+  transform: translateY(calc(100% + .28em));
   transition: transform 1.05s var(--e-out);
   transition-delay: calc(var(--i, 0) * .085s);
 }
