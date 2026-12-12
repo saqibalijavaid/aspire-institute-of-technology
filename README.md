@@ -8,6 +8,12 @@ skills institute — a project of **Aspire Group Pakistan**.
 Built as a zero-dependency static site: no framework, no build step, no runtime
 dependencies. Open `website/index.html` in a browser and it runs.
 
+The institute already runs its own site at aspireit.edu.pk, so this pitch piece
+is deliberately kept out of search and cannot compete with theirs for their own
+brand name: `website/robots.txt`, a `noindex` meta tag, and an `X-Robots-Tag`
+header from `vercel.json`. The URL still works when sent to someone directly.
+Remove all three once the client approves going live.
+
 ---
 
 ## Contents
