@@ -1,6 +1,6 @@
 # AiT — Aspire Institute of Technology
 
-**Live:** https://ait-landing-page.vercel.app
+**Live:** https://aspireit.vercel.app
 
 Landing page for **AiT (Aspire Institute of Technology)**, an online AI and technology
 skills institute — a project of **Aspire Group Pakistan**.
