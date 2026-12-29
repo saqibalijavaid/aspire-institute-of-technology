@@ -1,18 +1,24 @@
-# AiT — Aspire Institute of Technology
+# Aspire Institute of Technology (AiT) — Website
 
 **Live:** https://aspireit.vercel.app
 
-Landing page for **AiT (Aspire Institute of Technology)**, an online AI and technology
-skills institute — a project of **Aspire Group Pakistan**.
+The bilingual (English / اردو) website for **[Aspire Institute of Technology (AiT)](https://www.aspireit.edu.pk)**,
+an online AI and technology skills institute in Pakistan and a project of
+**Aspire Group Pakistan**. It presents the institute's programmes, teaching method,
+mentors, student outcomes and admissions in one page.
+
+Designed and developed by **[Maltoki Dev](https://maltoki.dev)**.
 
 Built as a zero-dependency static site: no framework, no build step, no runtime
 dependencies. Open `website/index.html` in a browser and it runs.
 
-The institute already runs its own site at aspireit.edu.pk, so this pitch piece
-is deliberately kept out of search and cannot compete with theirs for their own
-brand name: `website/robots.txt`, a `noindex` meta tag, and an `X-Robots-Tag`
-header from `vercel.json`. The URL still works when sent to someone directly.
-Remove all three once the client approves going live.
+### Search visibility
+
+The institute's established site is [aspireit.edu.pk](https://www.aspireit.edu.pk).
+Until this website is approved to launch, it is kept out of search engines so it never
+competes with the official site for the institute's own name. Three switches do this:
+`website/robots.txt`, the `noindex` meta tag in `index.html`, and the `X-Robots-Tag`
+header in `vercel.json`. Remove all three at launch.
 
 ---
 
@@ -123,6 +129,8 @@ directory, enables clean URLs, and applies baseline security headers.
 ```bash
 vercel --prod
 ```
+
+The only public address is **aspireit.vercel.app** (Vercel project `ait-landing-page`).
 
 ---
 
