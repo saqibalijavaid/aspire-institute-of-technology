@@ -1,6 +1,6 @@
 /* ============================================================
    AiT — interaction layer
-   Reveals · magnetic CTAs · language · filters · accordion
+   Reveals · language · filters · accordion
    ============================================================ */
 (function () {
   "use strict";
@@ -236,27 +236,6 @@
   } else {
     counters.forEach(function (el) {
       el.textContent = (parseFloat(el.getAttribute("data-count")) || 0).toLocaleString("en-US");
-    });
-  }
-
-  /* ---------------------------------------------------------
-     Magnetic CTAs — pointer-following, springs back on leave
-     --------------------------------------------------------- */
-  if (!reduced && window.matchMedia("(hover: hover)").matches) {
-    $$("[data-magnetic]").forEach(function (el) {
-      var strength = 0.28;
-      el.addEventListener("pointermove", function (e) {
-        var r = el.getBoundingClientRect();
-        var dx = e.clientX - (r.left + r.width / 2);
-        var dy = e.clientY - (r.top + r.height / 2);
-        el.style.transform = "translate(" + dx * strength + "px," + dy * strength * 0.6 + "px)";
-      });
-      el.addEventListener("pointerleave", function () {
-        el.style.transition = "transform .6s cubic-bezier(.16,1,.3,1)";
-        el.style.transform = "translate(0,0)";
-        setTimeout(function () { el.style.transition = ""; }, 600);
-      });
-      el.addEventListener("pointerenter", function () { el.style.transition = ""; });
     });
   }
 

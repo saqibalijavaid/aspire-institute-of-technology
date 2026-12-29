@@ -58,8 +58,29 @@ cd website && python3 -m http.server 8899
 
 ## Design system
 
+Institutional and plain-spoken: it should read like a serious national institute,
+not a tech startup.
+
 | Role | Choice |
 | --- | --- |
+| Headings | Source Serif 4, weight 600 |
+| Text, labels, figures | Source Sans 3 |
+| Urdu type | Noto Nastaliq Urdu |
+| Navy | `#13294B` (sections), `#1C355D` (logo navy, accents) |
+| Paper | `#FFFFFF` and `#F3F5F8` |
+| Accent | `#C80F2E` crimson, only for actions and small marks (section rules, tags) |
+| Depth | Hairline rules. No shadows, glows, grain or background grids |
+| Motion | Short fades on scroll. Nothing moves on its own |
+
+Iconography is a hand-built monoline SVG sprite (1.5px stroke on a 24px grid)
+defined once at the top of `index.html` and referenced via `<use>`. There are no
+emoji or icon-font dependencies.
+
+Deliberately avoided, because they make a page look template-made: italic accent
+phrases in headlines, monospace micro-labels, numbered list indices, scrolling logo
+strips, cursor-following buttons and decorative glows.
+
+--- | --- |
 | Structure type | Inter Tight — tight grotesk, −0.045em display tracking |
 | Emphasis type | Instrument Serif italic — the accent phrase in each headline |
 | Technical type | JetBrains Mono — labels, section indices, tabular figures |

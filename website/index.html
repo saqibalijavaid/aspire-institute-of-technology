@@ -4,19 +4,17 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<!-- Unapproved pitch piece. The institute already runs aspireit.edu.pk, so
-     this is kept out of search to avoid competing with their own site for
-     their own brand name, and so they do not find it before the pitch.
-     Remove this and robots.txt once the client signs off. -->
+<!-- Not launched yet. The institute's official site is aspireit.edu.pk, so this
+     page stays out of search until launch. Remove this and robots.txt at launch. -->
 <meta name="robots" content="noindex, nofollow" />
 <meta name="creator" content="Maltoki Dev (https://maltoki.dev)" />
 <title>AiT — Aspire Institute of Technology</title>
 <meta name="description" content="Pakistan's first internationally certified AI &amp; Tech skills institute. Learn from home, earn an international certificate, and become part of an AI-powered Pakistan. A project of Aspire Group Pakistan." />
-<meta name="theme-color" content="#0A1220" />
+<meta name="theme-color" content="#13294B" />
 <link rel="icon" href="assets/logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -102,7 +100,6 @@
 <symbol id="ic-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.4 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.2 8.2 0 0 1-2.4-1.48 9 9 0 0 1-1.66-2.07c-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.93.96-3.47-.23-.36a9.4 9.4 0 0 1 14.6-11.6 9.34 9.34 0 0 1 2.75 6.65 9.4 9.4 0 0 1-9.36 9.37ZM20.5 3.5A11.2 11.2 0 0 0 2.7 17.1L1.1 23l6.05-1.58a11.2 11.2 0 0 0 5.35 1.36h.01a11.2 11.2 0 0 0 8.03-19.1Z"/></symbol>
 </svg>
 
-<div class="progress" id="progress"></div>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
@@ -125,7 +122,7 @@
         <button class="seg__btn on" data-lang="en">EN</button>
         <button class="seg__btn" data-lang="ur">اردو</button>
       </div>
-      <a href="#enroll" class="btn btn--primary" data-magnetic style="--bh:44px;padding:0 22px;font-size:14px" data-i18n="nav.enroll">Apply Now</a>
+      <a href="#enroll" class="btn btn--primary" style="--bh:44px;padding:0 22px;font-size:14px" data-i18n="nav.enroll">Apply Now</a>
       <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -133,29 +130,10 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="hero__grid"></div>
-  <div class="hero__glow"></div>
-  <svg class="hero__circuit" viewBox="0 0 900 900" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-    <path d="M900 150H660l-40 40H430"/>
-    <path d="M900 260H720l-52 52H505l-38 38H300"/>
-    <path d="M900 400H760l-46 46H560"/>
-    <path d="M900 520H700l-40 40H470l-44 44H250"/>
-    <path d="M900 650H780l-48 48H540"/>
-    <path d="M660 190v120M505 312v160M714 446v180M660 560v130"/>
-    <circle cx="660" cy="190" r="4"/><circle cx="505" cy="312" r="4"/>
-    <circle cx="714" cy="446" r="4"/><circle cx="660" cy="560" r="4"/>
-    <circle cx="430" cy="190" r="4"/><circle cx="300" cy="350" r="4"/>
-    <circle cx="560" cy="446" r="4"/><circle cx="250" cy="604" r="4"/>
-    <circle class="node-ring" cx="660" cy="190" r="11"/>
-    <circle class="node-ring" cx="714" cy="446" r="11"/>
-    <circle class="node-ring" cx="300" cy="350" r="11"/>
-  </svg>
-
   <div class="container hero__in">
     <div class="hero__top">
       <div>
         <div class="hero__eyebrow" data-rv>
-          <span class="pulse"></span>
           <span data-i18n="hero.eyebrow">Pakistan's First Internationally Certified AI Institute</span>
         </div>
 
@@ -168,7 +146,7 @@
         <p class="lede lede--inv hero__lede" data-rv style="--i:3" data-i18n="hero.lede">Companies ab degree nahi, talent poochti hain. Ghar baithe seekho, international certificate hasil karo, aur khud AI-powered Pakistan ka hissa bano.</p>
 
         <div class="hero__cta" data-rv style="--i:4">
-          <a href="#courses" class="btn btn--primary" data-magnetic>
+          <a href="#courses" class="btn btn--primary">
             <span data-i18n="hero.cta1">Explore Programmes</span>
             <svg><use href="#ic-arr"/></svg>
           </a>
@@ -206,18 +184,6 @@
     </div>
   </div>
 </section>
-
-<!-- ============ MARQUEE ============ -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <div class="marquee__set">
-      <span>n8n</span><span>Zapier</span><span>Python</span><span>OpenAI</span><span>LangChain</span><span>Next.js</span><span>React</span><span>Upwork</span><span>Fiverr</span><span>Make</span><span>Supabase</span><span>Machine Learning</span>
-    </div>
-    <div class="marquee__set">
-      <span>n8n</span><span>Zapier</span><span>Python</span><span>OpenAI</span><span>LangChain</span><span>Next.js</span><span>React</span><span>Upwork</span><span>Fiverr</span><span>Make</span><span>Supabase</span><span>Machine Learning</span>
-    </div>
-  </div>
-</div>
 
 <!-- ============ TRUST ============ -->
 <section class="trust">
@@ -588,8 +554,6 @@
 
 <!-- ============ FINAL CTA ============ -->
 <section class="sec cta" id="enroll">
-  <div class="cta__grid"></div>
-  <div class="cta__glow"></div>
   <div class="container cta__in">
     <div class="sec-index sec-index--inv" style="justify-content:center" data-rv><b>—</b><span data-i18n="cta.ix">Limited seats</span></div>
     <h2 class="h-xl" data-rv style="--i:1" data-i18n-html="cta.title">The next batch starts <em>very soon</em></h2>
@@ -601,8 +565,8 @@
     </div>
 
     <div class="cta__btns" data-rv style="--i:4">
-      <a href="#" class="btn btn--primary" data-magnetic><span data-i18n="cta.btn1">Apply Now</span><svg><use href="#ic-arr"/></svg></a>
-      <a href="#" class="btn btn--ghost" data-magnetic data-i18n="cta.btn2">Free Career Counseling</a>
+      <a href="#" class="btn btn--primary"><span data-i18n="cta.btn1">Apply Now</span><svg><use href="#ic-arr"/></svg></a>
+      <a href="#" class="btn btn--ghost" data-i18n="cta.btn2">Free Career Counseling</a>
     </div>
   </div>
 </section>
