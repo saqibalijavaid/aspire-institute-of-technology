@@ -1210,24 +1210,21 @@ em, .em {
 .cta__in { position: relative; z-index: 1; }
 .cta h2 { max-width: 18ch; margin: 0 auto; }
 .cta .lede { margin: 24px auto 0; text-align: center; }
-.countdown { display: flex; justify-content: center; gap: 1px; margin: 52px 0; background: var(--line-inv-s); border: 1px solid var(--line-inv-s); width: max-content; margin-left: auto; margin-right: auto; }
-.cd { background: var(--ink); padding: 24px 30px; min-width: 112px; }
-.cd__v {
-  font-family: var(--mono);
-  font-variant-numeric: tabular-nums;
-  font-size: clamp(30px, 3.6vw, 44px);
-  font-weight: 500;
-  letter-spacing: -.05em;
-  line-height: 1;
-  color: var(--tx-inv);
-}
-.cd__k {
-  margin-top: 12px;
+.intake { margin: 52px auto; width: max-content; max-width: 100%; border: 1px solid var(--line-inv-s); padding: 26px 44px; text-align: center; }
+.intake__k {
   font-family: var(--mono);
   font-size: 10px;
   letter-spacing: .16em;
   text-transform: uppercase;
   color: var(--tx-inv-lo);
+}
+.intake__v {
+  margin-top: 12px;
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 500;
+  letter-spacing: -.03em;
+  line-height: 1.2;
+  color: var(--tx-inv);
 }
 .cta__btns { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
 
@@ -1291,6 +1288,9 @@ em, .em {
   color: var(--tx-inv-lo);
 }
 .foot__base .pk { color: var(--crimson); }
+.foot__credit { width: 100%; text-align: center; padding-top: 18px; border-top: 1px solid var(--line-inv-s); }
+.foot__credit a { display: inline-flex; align-items: center; gap: 5px; margin-left: 4px; padding: 6px 12px; border: 1px solid var(--crimson); border-radius: 999px; color: var(--tx-inv); font-weight: 600; transition: background .3s var(--e-out), color .3s var(--e-out); }
+.foot__credit a:hover { background: var(--crimson); color: #fff; }
 
 /* WhatsApp */
 .wa {
@@ -1414,8 +1414,7 @@ em, .em {
   .steps { grid-template-columns: 1fr 1fr; }
   .ctable th, .ctable td { padding: 15px 13px; font-size: 13.5px; }
   .ctable td:first-child { font-size: 9.5px; }
-  .countdown { width: 100%; flex-wrap: wrap; }
-  .cd { flex: 1; min-width: 40%; padding: 20px 14px; }
+  .intake { padding: 22px 24px; }
   .foot__grid { grid-template-columns: 1fr; }
   .courses__head, .cmp__head, .trust__head { flex-direction: column; align-items: flex-start; }
   .filters { width: 100%; overflow-x: auto; }
@@ -1448,13 +1447,13 @@ body.ur .story--lead .story__q { font-family: var(--urdu); font-style: normal; f
 
 /* Latin-script technical elements keep their own faces */
 body.ur .label, body.ur .sec-index, body.ur .num,
-body.ur .hstat__v, body.ur .tstat__v, body.ur .cd__v,
+body.ur .hstat__v, body.ur .tstat__v,
 body.ur .story__amt, body.ur .marquee__set span,
 body.ur .seg__btn[data-lang="en"], body.ur .mentor__av,
 body.ur .chat__av, body.ur .story__av { font-family: var(--mono); }
 
 /* uppercase carries no meaning in Urdu */
-body.ur .hstat__k, body.ur .tstat__k, body.ur .cd__k,
+body.ur .hstat__k, body.ur .tstat__k, body.ur .intake__k,
 body.ur .card__tag, body.ur .card__earn, body.ur .mentor__role,
 body.ur .mentor__exp, body.ur .ctable thead th, body.ur .ctable td:first-child,
 body.ur .filters button, body.ur .foot h4, body.ur .foot__base,

@@ -133,7 +133,7 @@ The following are placeholders and need real figures and links:
 - [ ] Hero statistics — enrolled students, total student earnings, placement rate
 - [ ] Mentor names, photographs and specialisations
 - [ ] Student success stories and earnings figures
-- [ ] Next intake date — currently hard-coded in `script.js` (`2026-08-20`)
+- [ ] Next intake date — the CTA shows "Dates announced soon" until the client gives one
 - [ ] Enrolment, counseling, WhatsApp, social and portal links
 - [ ] Confirm the certifying body named in the certification claims
 

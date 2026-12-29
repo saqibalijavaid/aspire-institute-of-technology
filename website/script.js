@@ -296,26 +296,4 @@
       }
     });
   });
-
-  /* ---------------------------------------------------------
-     Countdown — next intake
-     --------------------------------------------------------- */
-  var cd = $("#countdown");
-  if (cd) {
-    var target = new Date("2026-08-20T09:00:00").getTime();
-    var pad = function (n) { return String(n).padStart(2, "0"); };
-    function tick() {
-      var d = Math.max(target - Date.now(), 0);
-      var set = function (k, v) {
-        var el = cd.querySelector('[data-cd="' + k + '"]');
-        if (el) el.textContent = pad(v);
-      };
-      set("days",  Math.floor(d / 864e5));
-      set("hours", Math.floor((d % 864e5) / 36e5));
-      set("mins",  Math.floor((d % 36e5) / 6e4));
-      set("secs",  Math.floor((d % 6e4) / 1e3));
-    }
-    tick();
-    setInterval(tick, 1000);
-  }
 })();
